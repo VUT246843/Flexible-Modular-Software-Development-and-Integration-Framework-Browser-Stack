@@ -1,0 +1,179 @@
+                font-size: 10pt;
+
+
+
+                border-collapse: collapse;
+            })
+                window.processes = processes;
+                    insertColumn(row, memoryFormatter.formatBytes(process.memory));
+
+            document.addEventListener("WebUILoaded", () => {
+                    const lhsValue = lhs[window.sortKey];
+                    header.classList.remove("sorted-descending");
+            tbody tr:hover {
+</html>
+            }
+                }
+            </thead>
+            th.sorted-descending:after {
+                let newTable = document.createElement("tbody");
+            th {
+                    maximumFractionDigits: 2,
+
+                newTable.setAttribute("id", "process-table");
+                </tr>
+                maximumFractionDigits: 2,
+                } else {
+                width: 100%;
+                };
+            }
+                if (event.detail.name === "loadProcessStatistics") {
+                    }
+            }
+                    document.getElementById(window.sortKey).classList.add("sorted-ascending");
+                    let row = newTable.insertRow();
+            }
+                    unitDisplay: "narrow",
+
+                padding: 4px;
+                    });
+            }
+            }
+                    <th id="cpu">CPU</th>
+        <style>
+                    minimumFractionDigits: 2,
+                background-color: var(--table-row-odd);
+
+                    insertColumn(row, process.pid);
+                :root {
+            }
+                window.processes.forEach(process => {
+                    --table-row-hover: rgb(80, 79, 79);
+            }
+                    header.addEventListener("click", () => {
+                    --table-border: gray;
+                border: 1px solid var(--table-border);
+                minimumFractionDigits: 2,
+            table {
+        </script>
+
+
+            html {
+                    ladybird.sendMessage("updateProcessStatistics");
+            th {
+                ladybird.sendMessage("updateProcessStatistics");
+
+                            ? Direction.ascending
+    </body>
+                }
+                });
+            <tbody id="process-table"></tbody>
+            import { getByteFormatter }  from "resource://ladybird/utils.js";
+                    --table-border: gray;
+
+                        window.sortDirection = header.classList.contains("sorted-descending")
+                border-bottom: 1px solid var(--table-border);
+                document.querySelectorAll("th").forEach(header => {
+            document.addEventListener("WebUIMessage", event => {
+
+
+                    let column = row.insertCell();
+            });
+            });
+            tbody tr:nth-of-type(2n + 1) {
+                    --table-row-odd: rgb(57, 57, 57);
+            window.processes = [];
+                <tr>
+
+        <script type="module">
+                font-family: Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+                }, 1000);
+            };
+
+
+                    --table-row-hover: rgb(199, 198, 198);
+                :root {
+                setInterval(() => {
+
+            window.sortKey = "pid";
+                    <th id="memory">Memory</th>
+                    header.classList.remove("sorted-ascending");
+        </style>
+            });
+                    document.getElementById(window.sortKey).classList.add("sorted-descending");
+                });
+                    loadProcessStatistics(event.detail.data);
+                        return multiplier * lhsValue.localeCompare(rhsValue);
+    <head>
+                window.processes.sort((lhs, rhs) => {
+            const loadProcessStatistics = processes => {
+                });
+
+                    <th id="pid">PID</th>
+                }
+                let oldTable = document.getElementById("process-table");
+            };
+
+<!doctype html>
+                }
+            td,
+        <table>
+                const insertColumn = (row, value) => {
+
+            <thead>
+            });
+                });
+            }
+                text-align: left;
+                    const rhsValue = rhs[window.sortKey];
+    <body>
+                background-color: var(--table-row-hover);
+            th.sorted-ascending:after {
+                content: " ▼";
+        </table>
+
+        <title>Task Manager</title>
+                    insertColumn(row, process.name);
+            th:hover {
+            }
+            const renderSortedProcesses = () => {
+                background-color: var(--table-row-hover);
+                    <th id="name">Name</th>
+            }
+            @media (prefers-color-scheme: dark) {
+                color-scheme: light dark;
+                        window.sortKey = header.getAttribute("id");
+                }
+                cursor: pointer;
+                renderSortedProcesses();
+            const Direction = Object.freeze({
+                    --table-row-odd: rgb(229, 229, 229);
+                            : Direction.descending;
+<html>
+                        renderSortedProcesses();
+
+                ascending: 1,
+            const cpuFormatter = new Intl.NumberFormat([], {
+                return {
+
+                    return multiplier * (lhsValue - rhsValue);
+
+            const memoryFormatter = getByteFormatter(() => {
+
+                if (window.sortDirection === Direction.ascending) {
+            @media (prefers-color-scheme: light) {
+                    if (typeof lhsValue === "string") {
+
+
+                    insertColumn(row, cpuFormatter.format(process.cpu));
+                document.querySelectorAll("th").forEach(header => {
+                descending: 2,
+
+                    column.innerText = value;
+            window.sortDirection = Direction.ascending;
+    </head>
+                content: " ▲";
+                oldTable.parentNode.replaceChild(newTable, oldTable);
+                const multiplier = window.sortDirection === Direction.ascending ? 1 : -1;
+

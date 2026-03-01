@@ -1,0 +1,1890 @@
+            justify-content: space-between;
+        .stat-value {
+            stroke: var(--border-color);
+                    if (d.isRoot) return 'var(--root-color)';
+            <div class="tabs">
+            </div>
+            transition: all 0.2s ease;
+
+            align-items: center;
+        function zoomOut() {
+            transition: all 0.3s ease;
+        .edge-item {
+
+                    .attr('y1', d => d.source.y)
+            align-items: center;
+            border-radius: 6px;
+                    name.toLowerCase().includes(filter.toLowerCase())
+            // Update incoming edges
+            inset: 0;
+        .detail-title {
+            padding: 12px 20px;
+            outline: none;
+
+
+                    const prefix = 'var GC_GRAPH_DUMP = ';
+
+            const instances = stats.instances.slice(0, maxNodes);
+        const mainApp = document.getElementById('main-app');
+
+            }
+                <div class="stat-item">
+
+        .path-node::before {
+            font-size: 11px;
+            color: var(--text-primary);
+            color: var(--accent-cyan);
+
+        }
+
+            font-family: 'JetBrains Mono', monospace;
+            while (queue.length > 0) {
+            `;
+            flex-direction: column;
+            font-weight: 600;
+            font-size: 13px;
+
+            font-size: 16px;
+
+            font-weight: 600;
+                    <span class="edge-address">${formatAddress(edge)}</span>
+                        <div class="class-bar" style="width: ${(stats.count / maxCount) * 100}%"></div>
+            const display = document.getElementById('selected-node-display');
+                <div class="stat-item">
+            background: var(--bg-tertiary);
+        function bfsToRoot(startAddr) {
+
+            border-bottom: 1px solid var(--border-color);
+                entries.sort((a, b) => b[1].count - a[1].count);
+        }
+            transition: all 0.15s ease;
+        }
+            transition: transform 0.2s ease;
+            e.preventDefault();
+        .stat-value.orange { color: var(--accent-orange); }
+        // Usage: ?script=file:///path/to/gc-graph.js (the .js file sets var GC_GRAPH_DUMP = {...})
+            border-bottom: 1px solid var(--border-color);
+
+                    const scale = event.transform.k;
+            try {
+            display: flex;
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+        .graph-mode-toggle {
+            overflow: hidden;
+            color: var(--text-muted);
+
+
+        .mode-btn.active {
+                    <span class="stat-value green" id="stat-classes">0</span>
+                const node = heapData[addr];
+            const maxCount = Math.max(...Object.values(classStats).map(s => s.count));
+
+            inset: 0;
+            font-weight: 600;
+                visualizeClass(selectedClass);
+        .drop-title {
+
+            setupTabs();
+        /* Header */
+            g.selectAll('.link')
+            display: none;
+            animation: spin 1s linear infinite;
+                    <div class="path-node ${isRoot ? 'root' : ''} ${isTarget ? 'target' : ''}"
+        }
+        .class-item.selected {
+
+            width: 10px;
+            height: 3px;
+            opacity: 0.8;
+            color: var(--root-color);
+                    loading.classList.add('hidden');
+            function dragged(event) {
+            svg.append('defs').append('marker')
+
+
+                    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+            grid-column: 1 / -1;
+            highlightPath(path);
+            `).join('') || '<div class="no-selection">No incoming edges</div>';
+            overflow: hidden;
+                tab.addEventListener('click', () => {
+            font-size: 11px;
+            padding-left: 16px;
+            width: 36px;
+                entries = entries.filter(([name]) =>
+                const className = heapData[decimalAddr].class_name;
+            return active ? active.dataset.sort : 'count';
+            font-family: 'JetBrains Mono', monospace;
+            return null; // No path found
+
+                     onclick="selectClass('${name}')">
+
+        }
+            height: 100%;
+        }
+            border-radius: 6px;
+                if (node.root) classStats[className].hasRoot = true;
+        .header-stats {
+            dropZone.classList.add('drag-over');
+            font-size: 18px;
+        .legend-item {
+            --text-secondary: #8a919a;
+        .link {
+            color: var(--text-primary);
+        #drop-zone {
+                });
+                } else {
+            font-weight: 600;
+            padding: 8px 16px;
+
+        }
+            border-bottom: 1px solid var(--border-color);
+                );
+                .classed('highlighted', false);
+        }
+        }
+            font-size: 13px;
+        function renderClassList(filter = '', sortBy = 'count') {
+            transition: opacity 0.2s ease;
+            <div class="graph-mode-toggle">
+        }
+        const loading = document.getElementById('loading');
+            border-left: 2px solid var(--border-color);
+        /* Filter buttons */
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+                    if (text.startsWith(prefix))
+            });
+                rootsByType[shortType].push({ addr, fullType: rootType, node: heapData[addr] });
+        .file-input-wrapper {
+            selectedClass = className;
+
+            function dragstarted(event) {
+            font-size: 13px;
+                // Add all nodes that point to this one
+                isPaused = !isPaused;
+            svg.selectAll('*').remove();
+        /* Root type badges */
+            --accent-cyan: #00d4ff;
+            font-family: 'JetBrains Mono', monospace;
+
+        }
+                    <input type="text" class="search-input" id="class-search" placeholder="Filter classes...">
+            if (sortBy === 'count') {
+            --bg-primary: #0a0e14;
+            padding: 6px 12px;
+                        <span class="edge-class">${escapeHtml(root.node.class_name)}</span>
+                    <button class="filter-btn" data-sort="edges">By Edges</button>
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+            font-size: 13px;
+            justify-content: center;
+            overflow: hidden;
+
+            padding: 8px 16px;
+        // File handling
+            color: var(--text-primary);
+        }
+        function getCurrentSort() {
+            reverseEdges = {};
+            --bg-elevated: #1a222d;
+        .mode-btn {
+        }
+        .class-name {
+
+            justify-content: space-between;
+        }
+            font-size: 11px;
+    <div id="loading" class="loading hidden">
+            simulation.on('tick', () => {
+
+
+                .attr('refX', 20)
+                })
+            padding: 0;
+
+        }
+                .append('path')
+        function highlightNode(addr) {
+        }
+            if (scriptUrl) {
+        }
+            align-items: center;
+        }
+            text-overflow: ellipsis;
+        }
+        // Handle window resize
+                    <input type="text" class="search-input" id="root-search" placeholder="Filter roots...">
+            display: flex;
+            // Sort
+
+                .data(filteredLinks)
+            const pathSet = new Set(path);
+
+            color: var(--accent-orange);
+            renderClassList();
+        }
+        function toHex(addr) {
+        }
+            font-size: 12px;
+        });
+
+        }
+            display: flex;
+                    <button class="filter-btn active" data-sort="count">By Count</button>
+            rootNodes = {};
+            font-size: 12px;
+                content.style.display = 'none';
+                for (const incoming of (reverseEdges[current] || [])) {
+        // Utility functions
+
+                    // Looks like hex without prefix
+            display: flex;
+            justify-content: center;
+            highlightNode(addr);
+
+                if (!rootsByType[shortType]) {
+                        mainApp.classList.add('visible');
+
+        .path-node.target::before {
+            max-height: 200px;
+
+        }
+        ::-webkit-scrollbar-thumb {
+        }
+            text-transform: uppercase;
+            align-items: center;
+        }
+                }
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+            background: var(--root-color);
+
+            width: 8px;
+            position: absolute;
+        .tab-content {
+        .reload-btn:hover {
+            }
+        }
+                    <div class="section-title">
+            <div class="drop-border">
+
+                <button class="address-search-btn" onclick="searchByAddress()">Go</button>
+                    .attr('x2', d => d.target.x)
+            margin-left: 8px;
+                <div class="class-list" id="root-list"></div>
+            align-items: center;
+            </div>
+                if (input.toLowerCase().startsWith('0x')) {
+                } catch (err) {
+            svg.transition().call(zoom.scaleBy, 0.67);
+                        alert('Script loaded but GC_GRAPH_DUMP was not defined');
+                const shortType = rootType.split(' ')[0];
+<!DOCTYPE html>
+            width: 100%;
+            border-radius: 4px;
+            background: var(--bg-tertiary);
+                        return 'var(--accent-cyan)';
+            svg = d3.select('#graph-svg');
+
+            background: var(--accent-orange);
+        .node:hover circle {
+                .attr('fill', 'var(--border-color)');
+        .file-input-btn:hover {
+            stroke-width: 2px;
+            <div class="detail-section" id="incoming-section">
+                if (!event.active) simulation.alphaTarget(0);
+        }
+            height: 48px;
+        }
+            cursor: pointer;
+        }
+                class_name: heapData[addr].class_name,
+                <button class="graph-btn" onclick="resetZoom()" title="Reset View">&#8634;</button>
+        .root-category-header {
+        fileInput.addEventListener('change', (e) => {
+        }
+            font-family: 'JetBrains Mono', monospace;
+            border-radius: 2px;
+            let categoryIndex = 0;
+            margin-bottom: 8px;
+        .root-type {
+        .edge-item.root {
+            document.getElementById('address-input')?.addEventListener('keypress', (e) => {
+
+            flex: 1;
+        .class-item {
+            list.innerHTML = html || '<div class="no-selection">No roots found</div>';
+<html lang="en">
+            color: var(--accent-cyan);
+            margin-bottom: 2px;
+
+                    let text = e.target.result;
+                </div>
+            font-size: 7px;
+            }));
+
+        }
+        }
+                <button class="file-input-btn" onclick="document.getElementById('file-input').click()">
+        <div class="brand">
+                for (const root of roots) {
+            padding: 12px 16px;
+        }
+                <div class="selected-node-info">
+            background: var(--bg-primary);
+        }
+            position: fixed;
+            <div class="detail-header">
+            const outgoing = node.edges || [];
+            if (file) loadFile(file);
+        .panel-header {
+            </div>
+        .root-category-header:hover {
+                event.subject.fx = event.x;
+
+
+            left: -5px;
+        let heapData = null;
+
+            transition: opacity 0.3s ease;
+            color: var(--text-secondary);
+            font-weight: 500;
+            svg.transition().call(zoom.scaleBy, 1.5);
+            } catch (e) {
+
+            width: 8px;
+            align-items: center;
+            }
+                <div class="path-content" id="path-content">
+        .left-panel {
+        <!-- Header -->
+        .path-node-class {
+            }
+        .right-panel {
+        }
+        .path-header {
+
+            height: 8px;
+
+            background: var(--bg-elevated);
+            display: none;
+            background: var(--bg-tertiary);
+            display: flex;
+        .class-item.root-class {
+        }
+            background: var(--bg-tertiary);
+                            links.push({ source: addr, target: edge });
+
+            // Add arrow marker
+                    }
+            cursor: pointer;
+        dropZone.addEventListener('dragleave', () => {
+            padding: 10px 14px;
+        }
+        });
+        }
+
+            display: flex;
+                pathContent.innerHTML = '<div class="no-selection">No path to root found (node may be unreachable)</div>';
+
+                <div class="section-header" onclick="toggleSection('incoming')">
+            width: 100%;
+
+                    <span class="edge-address">${formatAddress(edge)}</span>
+                } else {
+        function formatAddress(addr) {
+        .search-box {
+        }
+        .header-brand {
+
+                        if (heapData[edge]) {
+            align-items: center;
+            font-size: 13px;
+            }
+            background: var(--root-color);
+            width: 100%;
+            flex-direction: column;
+            content: '';
+            --accent-yellow: #e5c07b;
+            padding: 2px 6px;
+        }
+            color: var(--text-primary);
+                    simulation.alpha(0.3).restart();
+        }
+            background: var(--bg-elevated);
+                    <div class="no-selection">Select a node to see its retention path</div>
+        }
+            const maxNodes = 500;
+        .class-bar {
+            color: var(--text-secondary);
+                // Handle hex (0x...) or decimal input
+                <div class="file-name" id="file-name">-</div>
+
+                    <span class="stat-value purple" id="stat-edges">0</span>
+        }
+
+                        </div>
+            color: var(--text-primary);
+            transition: all 0.2s ease;
+                }
+            font-weight: 600;
+                event.subject.fy = event.subject.y;
+            // Stop existing simulation
+            cursor: pointer;
+                    if (d.isTarget) return '#33ddff';
+        }
+        }
+                .force('center', d3.forceCenter(width / 2, height / 2))
+            font-size: 10px;
+
+                    classStats[className] = { count: 0, edges: 0, hasRoot: false, instances: [] };
+            box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.1);
+        /* Drop Zone */
+            padding: 16px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+                    // Show labels when zoomed in past 1.5x
+            <div class="path-section">
+            background: rgba(15, 20, 25, 0.9);
+        .path-node:last-child {
+
+
+            font-family: 'JetBrains Mono', monospace;
+                const rootType = rootNodes[addr];
+        function searchByAddress() {
+
+                <div class="edge-item ${heapData[edge]?.root ? 'root' : ''}" onclick="selectNode('${edge}')">
+            background: var(--accent-cyan);
+            border-radius: 4px;
+        }
+            --accent-orange: #ff9f43;
+                html += `<div id="${categoryId}" class="root-category-content" style="display: none;">`;
+            return hex.length > 10 ? '...' + hex.slice(-8) : '0x' + hex;
+        }
+                    <div class="node-address">${toHex(addr)}</div>
+            display: flex;
+
+            const node = heapData[addr];
+            align-items: center;
+        </header>
+        .panel-title {
+        }
+                    if (reverseEdges[edge]) {
+            font-weight: 600;
+                </div>
+            color: var(--text-muted);
+            });
+
+            background: var(--bg-tertiary);
+        }
+                if (filter && !type.toLowerCase().includes(filter.toLowerCase())) continue;
+        }
+            font-family: inherit;
+            });
+            to { transform: rotate(360deg); }
+        }
+        // Allow Enter key to trigger search
+                        queue.push([...path, incoming]);
+            padding: 12px 32px;
+            background: var(--bg-primary);
+        }
+
+</body>
+                .selectAll('line')
+        .brand-sub {
+        .tab.active {
+        }
+        .address-search {
+        }
+                    const labelOpacity = scale > 0.8 ? Math.min((scale - 0.8) / 0.4, 1) : 0;
+            border-bottom-color: var(--accent-cyan);
+                            nodeSet.add(edge);
+            position: relative;
+        .path-title {
+            justify-content: center;
+        /* Loading indicator */
+            background: var(--bg-secondary);
+            flex: 1;
+            }).join('');
+        .graph-controls {
+                if (data[addr].root) {
+            left: 20px;
+        }
+
+            margin-bottom: 16px;
+        <div class="spinner"></div>
+
+            color: var(--text-primary);
+            color: var(--text-primary);
+        .path-node-addr {
+            color: var(--text-secondary);
+        }
+            const height = svg.node().parentElement.clientHeight;
+        let graphMode = 'outgoing'; // 'outgoing' or 'incoming'
+            border: none;
+            pathContent.innerHTML = path.map((addr, i) => {
+        }
+            width: 28px;
+            font-weight: 600;
+            }
+
+
+
+
+            align-items: center;
+            const node = g.append('g')
+                selectNode(decimalAddr);
+            margin-top: 8px;
+            font-family: inherit;
+            padding: 10px 12px;
+
+        })();
+
+            </div>
+        }
+        function selectNode(addr) {
+                alert('Address not found in heap dump');
+                id: addr,
+            // Build reverse edges map
+                const path = queue.shift();
+            position: fixed;
+            font-size: 14px;
+            font-size: 14px;
+            border-radius: 6px;
+
+
+            width: 40px;
+            background: var(--bg-elevated) !important;
+            gap: 6px;
+        .detail-section {
+                }
+            border-radius: 4px;
+        /* Path to Root */
+        }
+        .node circle {
+        }
+            visualizeClass(className);
+    <meta charset="UTF-8">
+        }
+            font-weight: 600;
+            font-size: 10px;
+        function processData(data) {
+        <main class="graph-container">
+
+            font-size: 12px;
+                    alert('Failed to load script: ' + scriptUrl);
+            g.selectAll('*').remove();
+            </div>
+            // Highlight connected links
+        .spinner {
+            background: rgba(0, 212, 255, 0.1);
+            const link = g.append('g')
+            justify-content: center;
+                    return '#6b7a8a';
+            display: flex;
+            justify-content: center;
+        let selectedNode = null;
+            font-size: 12px;
+                <button class="graph-btn" onclick="zoomOut()" title="Zoom Out">-</button>
+        const fileInput = document.getElementById('file-input');
+        .drop-border {
+            background: var(--border-color);
+        .header-brand-icon {
+            --accent-purple: #b48ead;
+                    <span class="arrow">&#8594;</span> Outgoing
+        /* Left Panel - Classes */
+            </div>
+            padding: 10px 12px;
+                    // Strip "var GC_GRAPH_DUMP = " prefix and trailing ";\n" if present (.js format)
+        #main-app {
+                    loading.classList.add('hidden');
+            margin-bottom: 0;
+
+            pointer-events: none;
+                    const data = JSON.parse(text);
+            <div class="tab-content active" id="tab-classes">
+            background: rgba(15, 20, 25, 0.9);
+        <div class="loading-text">Processing heap dump...</div>
+    </script>
+        .tab-content.active {
+            text-transform: uppercase;
+        }
+        .tab:hover {
+        #drop-zone.drag-over {
+            padding: 12px 16px;
+
+                });
+            simulation = d3.forceSimulation(nodes)
+            max-width: 600px;
+
+            align-items: center;
+        .graph-info {
+            border-bottom: 1px solid var(--border-color);
+            }
+            padding: 2px 8px;
+            transition: background 0.2s ease;
+        .legend-dot.default { background: var(--node-default); }
+
+            font-family: 'Space Grotesk', -apple-system, sans-serif;
+                link
+            const active = document.querySelector('.filter-btn.active');
+        function highlightPath(path) {
+
+            border-left-color: var(--root-color);
+        }
+                        if (d.id === selectedNode) return 'var(--accent-orange)';
+            background: rgba(255, 107, 157, 0.2);
+            padding: 3px 8px;
+            height: 36px;
+            const incoming = reverseEdges[addr] || [];
+            const content = document.getElementById(categoryId);
+                    </div>
+                .attr('dy', -12)
+
+        .address-input {
+        /* Right Panel - Details */
+            align-items: center;
+        @keyframes spin {
+
+        function setGraphMode(mode) {
+            const toggle = document.getElementById(categoryId + '-toggle');
+                        <div class="path-node-info">
+            fill: none;
+            border-bottom: 2px solid transparent;
+            // Update stats
+                .text(d => `${d.class_name}\n${d.id}`);
+                    rootNodes[addr] = data[addr].root;
+                    <span class="arrow">&#8592;</span> Incoming
+            border-left: 3px solid var(--root-color);
+        .mode-btn .arrow {
+            if (simulation) {
+            color: var(--text-muted);
+        }
+
+            background: var(--accent-cyan);
+        }
+        let simulation = null;
+
+            for (const addr in data) {
+            border-top-color: var(--accent-cyan);
+
+                <div class="header-brand">
+            color: var(--bg-primary);
+            letter-spacing: 1px;
+                <div class="section-header" onclick="toggleSection('outgoing')">
+            backdrop-filter: blur(8px);
+            heapData = data;
+                    <div style="flex: 1; min-width: 0;">
+            if (simulation) simulation.stop();
+
+        .mode-btn:hover {
+            const stats = classStats[className];
+        ::-webkit-scrollbar {
+            cursor: pointer;
+                <div class="path-header">
+            background: var(--bg-tertiary);
+        }
+            color: var(--text-primary);
+            <div class="tab-content" id="tab-roots">
+
+                }
+                    <div class="node-class">${escapeHtml(node.class_name)}</div>
+                    alert('Error parsing JSON: ' + err.message);
+            overflow: hidden;
+            e.preventDefault();
+
+
+            const width = svg.node().parentElement.clientWidth;
+            font-size: 64px;
+                    if (d.id === addr) return 'var(--accent-orange)';
+            }
+
+            color: var(--text-muted);
+
+            background: var(--bg-secondary);
+        window.addEventListener('resize', () => {
+        /* Main Layout */
+
+            display: none;
+
+        }
+        .treemap-label {
+            node.append('circle')
+            display: flex;
+                selectedClass = className;
+        .brand {
+            transition: all 0.2s ease;
+            const path = bfsToRoot(selectedNode);
+        .legend-dot {
+        }
+
+            }
+        /* Treemap styles */
+
+            </div>
+        }
+
+
+        .path-node-info {
+            });
+
+                    g.attr('transform', event.transform);
+            gap: 8px;
+            const list = document.getElementById('class-list');
+            transition: all 0.2s ease;
+        }
+        }
+            display: none;
+                </div>
+            height: 100vh;
+        // Graph controls
+        .file-name {
+            background: var(--accent-cyan-dim);
+                    if (!visited.has(incoming)) {
+            border-radius: 6px;
+            align-items: center;
+            }
+            cursor: pointer;
+            const width = svg.node().parentElement.clientWidth;
+            <div class="address-search">
+            display: none;
+            word-break: break-all;
+        .path-node:first-child {
+
+
+            flex: 1;
+        function initGraph() {
+            backdrop-filter: blur(8px);
+        ::-webkit-scrollbar-thumb:hover {
+        }
+        .link.path-highlight {
+        .graph-btn {
+            position: absolute;
+        .stat-value.green { color: var(--accent-green); }
+            opacity: 0;
+            renderClassList(document.getElementById('class-search').value, getCurrentSort());
+
+                <input type="file" id="file-input" accept=".json,.js">
+    <title>Ladybird GC Heap Explorer</title>
+                .scaleExtent([0.1, 10])
+                .attr('stroke-width', d => d.id === addr ? 4 : 2)
+
+            --accent-cyan-dim: #00a3c7;
+            padding: 12px;
+            border-right: 1px solid var(--border-color);
+                .attr('refY', 0)
+            font-family: 'Space Grotesk', sans-serif;
+
+        }
+        }
+            const queue = [[startAddr]];
+        }
+                            ${node.root ? `<div class="path-root-info">${escapeHtml(node.root)}</div>` : ''}
+            width: 48px;
+
+                </div>
+            const pathContent = document.getElementById('path-content');
+
+                    <div class="header-brand-icon">GC</div>
+            reader.onload = (e) => {
+        }
+            padding: 10px 0;
+            justify-content: space-between;
+                isRoot: !!heapData[addr].root,
+            const modeLabel = graphMode === 'outgoing' ? 'outgoing refs from' : 'incoming refs to';
+            font-weight: 600;
+            border: 1px solid var(--border-highlight);
+            font-size: 14px;
+                    dropZone.classList.add('hidden');
+                    <span class="class-count">${roots.length}</span>
+            const params = new URLSearchParams(window.location.search);
+            <div class="graph-legend">
+                }
+        function selectClass(className) {
+            flex: 1;
+        <!-- Right Panel -->
+            const pathEdges = new Set();
+        }
+                </div>
+
+            opacity: 0.6;
+            display: flex;
+            border-radius: 50%;
+        .node-class {
+            border-radius: 8px;
+                    }
+                    document.getElementById('pause-btn').innerHTML = '&#9208;';
+            font-size: 11px;
+
+
+        }
+            for (const addr in data) {
+            font-family: 'JetBrains Mono', monospace;
+                <div class="drop-icon">&#128202;</div>
+            border-radius: 3px;
+    </div>
+            align-items: center;
+                if (e.key === 'Enter') searchByAddress();
+
+            align-items: center;
+                    <button class="filter-btn" data-sort="name">By Name</button>
+                    <span class="section-toggle">&#9660;</span>
+            background: var(--accent-cyan-dim);
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                .attr('class', 'node')
+            min-height: 100vh;
+
+            align-items: center;
+                </div>
+
+                content.style.display = 'block';
+            stroke-opacity: 1;
+
+                // Check if we've reached a root
+                    document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
+            // Render class list
+            transition: background 0.15s ease;
+                        if (heapData[d.id]?.root) return 'var(--root-color)';
+            }
+            color: var(--text-muted);
+
+                        links.push({ source: incoming, target: addr });
+                .attr('markerHeight', 6)
+
+        }
+            flex-shrink: 0;
+            justify-content: space-between;
+            margin-top: 16px;
+                entries.sort((a, b) => b[1].edges - a[1].edges);
+            color: var(--text-secondary);
+
+            g.selectAll('.link')
+        .drop-subtitle {
+            document.getElementById('outgoing-count').textContent = outgoing.length;
+        }
+        .root-category-content {
+
+                        nodeSet.add(incoming);
+            // Compute class statistics
+</html>
+            stroke: var(--accent-cyan);
+            border-color: var(--accent-cyan);
+        .legend-item:last-child {
+            selectedNode = addr;
+            document.getElementById('incoming-content').innerHTML = incoming.map(edge => `
+                <input type="text" id="address-input" class="address-input" placeholder="Find by address (0x...)">
+            border-radius: 6px;
+            border-left-color: var(--accent-orange);
+
+            <div class="detail-section" id="outgoing-section">
+            padding: 12px 16px;
+
+        }
+                <div class="tab active" data-tab="classes">Classes</div>
+            margin-bottom: 12px;
+
+                    <div class="section-title">
+        .address-input:focus {
+                node.attr('transform', d => `translate(${d.x},${d.y})`);
+        /* Tabs */
+                .force('collision', d3.forceCollide().radius(25));
+        // Auto-load heap data via <script> tag to avoid CORS issues with file:// URLs.
+
+                document.head.appendChild(script);
+            // Filter
+
+        .edge-address {
+            background: var(--bg-elevated);
+            left: 50%;
+                const categoryId = `root-category-${categoryIndex++}`;
+        }
+
+
+                    } else {
+            margin-left: 8px;
+        .treemap-container {
+            color: var(--text-primary);
+            transition: opacity 0.2s ease;
+                if (isPaused) {
+
+            font-weight: 700;
+            document.getElementById('graph-info').textContent =
+        }
+            background: var(--bg-elevated);
+
+            cursor: pointer;
+        .graph-legend {
+            // Group roots by type
+            --text-muted: #5c6370;
+            margin-bottom: 8px;
+            font-size: 14px;
+            display: flex;
+            margin-top: 24px;
+            font-weight: 600;
+
+        function toggleRootCategory(categoryId) {
+            <div class="graph-info" id="graph-info">
+        }
+            font-family: 'JetBrains Mono', monospace;
+    <!-- Drop Zone -->
+            flex-direction: column;
+
+
+            for (const addr of instances) {
+
+            const file = e.dataTransfer.files[0];
+            top: 32px;
+        }
+        });
+            const input = document.getElementById('address-input').value.trim();
+        function setupTabs() {
+
+            border-radius: 16px;
+                    return 'var(--node-default)';
+        let isPaused = false;
+
+                    // Show what this class references (outgoing edges)
+                classStats[className].edges += (node.edges || []).length;
+
+
+        :root {
+        #drop-zone.hidden {
+        }
+
+                </button>
+            --accent-red: #e06c75;
+            display: flex;
+                .classed('highlighted', d => d.source.id === addr || d.target.id === addr);
+                totalEdges += (node.edges || []).length;
+
+                </div>
+            border: 2px dashed var(--border-color);
+            font-weight: 600;
+        function toggleSection(section) {
+        function escapeHtml(text) {
+                    <span class="edge-class">${escapeHtml(heapData[edge]?.class_name || 'Unknown')}</span>
+            font-weight: 700;
+            display.innerHTML = `
+                loading.classList.remove('hidden');
+            overflow: hidden;
+                    <span class="stat-label">Classes</span>
+            // Highlight in graph
+            document.getElementById('stat-edges').textContent = totalEdges.toLocaleString();
+            document.getElementById('file-name').textContent = file.name;
+                    pathEdges.has(`${d.source.id}-${d.target.id}`) ||
+            cursor: pointer;
+                try {
+                <button class="mode-btn active" id="mode-outgoing" onclick="setGraphMode('outgoing')">
+        }
+                </div>
+            color: var(--text-muted);
+                html += `</div>`;
+            border-radius: 8px;
+            color: var(--text-secondary);
+            display: flex;
+                            <div class="path-node-class">${escapeHtml(node.class_name)}</div>
+                };
+            color: var(--bg-primary);
+                    ${node.root ? `<div class="node-root-badge">ROOT: ${escapeHtml(node.root)}</div>` : ''}
+                renderClassList(e.target.value, getCurrentSort());
+                    <span class="edge-class">${escapeHtml(heapData[edge]?.class_name || 'Unknown')}</span>
+                    <span class="stat-value orange" id="stat-roots">0</span>
+        .tab {
+        /* Scrollbar styling */
+            padding: 16px;
+                    }
+            }
+            color: var(--text-secondary);
+                    }
+        .section-header {
+        .address-search-btn {
+                .on('zoom', (event) => {
+        }
+            display: flex;
+            align-items: center;
+        }
+        }
+        function renderRootList(filter = '') {
+            --graph-bg: #080c10;
+        }
+                .attr('d', 'M 0,-5 L 10,0 L 0,5')
+        }
+            height: 100%;
+            </div>
+        }
+            align-items: baseline;
+            overflow: hidden;
+        .address-search-btn:hover {
+                .force('link', d3.forceLink(filteredLinks).id(d => d.id).distance(80))
+            transition: r 0.2s ease;
+        #treemap-svg {
+            if (selectedClass) {
+        let svg, g, zoom;
+    <style>
+                <div class="legend-item"><div class="legend-dot root"></div> Root node</div>
+
+
+                    pathEdges.has(`${d.target.id}-${d.source.id}`)
+            r: 10;
+        }
+            // Highlight path in graph
+                .join('line')
+        /* Address search */
+            findPathToRoot();
+            const nodeSet = new Set(instances);
+
+        </div>
+                        processData(GC_GRAPH_DUMP);
+            border: none;
+                renderRootList(e.target.value);
+                return;
+
+                </div>
+
+        .legend-dot.root { background: var(--root-color); }
+            border-radius: 6px;
+
+        function visualizeClass(className) {
+                <div id="selected-node-display">
+        <!-- Graph Container -->
+
+
+
+
+            for (const addr in data) {
+                <div class="search-box">
+            word-break: break-all;
+
+
+        .tabs {
+        }
+        <div class="drop-content">
+            font-size: 15px;
+        }
+
+
+            stroke-opacity: 0.8;
+                .classed('path-highlight', d =>
+            margin-bottom: 2px;
+            font-size: 12px;
+            background: var(--accent-cyan);
+            dropZone.classList.remove('drag-over');
+            border: 1px solid var(--border-color);
+            </div>
+            document.getElementById('outgoing-content').innerHTML = outgoing.map(edge => `
+                .attr('class', 'node-label')
+            const rootsByType = {};
+            border-radius: 8px;
+        .drop-icon {
+        }
+            display: grid;
+
+            flex: 1;
+            font-family: 'JetBrains Mono', monospace;
+        function findPathToRoot() {
+        .section-title {
+
+                event.subject.fy = null;
+            overflow: hidden;
+
+        .link.highlighted {
+            renderRootList();
+        let classStats = null;
+                .attr('class', 'link')
+            justify-content: space-between;
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+        }
+            font-family: 'JetBrains Mono', monospace;
+
+        }
+            background: var(--bg-secondary);
+                const node = data[addr];
+            fill: var(--text-secondary);
+            const file = e.target.files[0];
+            }
+                    if (d.isTarget) return '#33ddff';
+            border-radius: 4px;
+            display: flex;
+        }
+            gap: 12px;
+
+            }
+        }
+                .call(d3.drag()
+                    decimalAddr = input;
+                const node = data[addr];
+            transform: translateY(-1px);
+
+        }
+        }
+                <div class="stat-item">
+                <button class="graph-btn" onclick="zoomIn()" title="Zoom In">+</button>
+        });
+            margin-bottom: 6px;
+            transition: all 0.2s ease;
+            align-items: center;
+        }
+        }
+            cursor: pointer;
+                event.subject.fx = event.subject.x;
+        dropZone.addEventListener('drop', (e) => {
+            backdrop-filter: blur(8px);
+            document.getElementById('stat-roots').textContent = Object.keys(rootNodes).length.toLocaleString();
+        .path-node.root::before {
+
+            // Limit total nodes
+                         onclick="selectNode('${addr}')" style="cursor: pointer;">
+            box-sizing: border-box;
+        }
+        .root-category-header .class-name {
+            left: 20px;
+        .class-count {
+
+                .style('opacity', 0);
+            height: 300px;
+            font-size: 12px;
+            pointer-events: none;
+            <div class="header-stats">
+                    .on('end', dragended))
+            initGraph();
+        }
+        }
+                .attr('stroke', d => {
+
+                    renderClassList(document.getElementById('class-search').value, btn.dataset.sort);
+            --text-primary: #e6e8eb;
+            font-family: 'JetBrains Mono', monospace;
+            border-radius: 10px;
+
+        .class-list {
+            if (!path) {
+            const links = [];
+            font-size: 13px;
+            cursor: pointer;
+            for (const addr in rootNodes) {
+            node.append('title')
+                    <span class="class-name" style="color: var(--root-color)">${escapeHtml(type)}</span>
+                    </div>
+        </main>
+            --bg-tertiary: #151b23;
+                .on('click', (event, d) => {
+                    decimalAddr = BigInt(input).toString();
+    </div>
+                });
+                .attr('stroke-width', d => pathSet.has(d.id) ? 4 : 2);
+                pathEdges.add(`${path[i]}-${path[i + 1]}`);
+                <div class="drop-subtitle">JSON file from LibGC heap dump</div>
+        });
+                <div class="legend-item"><div class="legend-dot connected"></div> Connected</div>
+            overflow-y: auto;
+
+        body {
+    <div id="main-app">
+            text-align: center;
+            });
+            font-size: 12px;
+            background: rgba(15, 20, 25, 0.95);
+                } else if (/^[0-9a-fA-F]+$/.test(input) && input.length > 10) {
+            --accent-green: #98c379;
+        function toggleSimulation() {
+            document.querySelectorAll('.tab').forEach(tab => {
+                .attr('fill', d => {
+            margin-right: 12px;
+                reverseEdges[addr] = [];
+                    tab.classList.add('active');
+            top: 20px;
+
+
+        #drop-zone.drag-over .drop-border {
+        .edge-class {
+            g = svg.append('g');
+            top: 20px;
+        .node text {
+        }
+
+            font-size: 12px;
+            border: 3px solid var(--border-color);
+                        dropZone.classList.add('hidden');
+                </div>
+            bottom: 20px;
+            // Clear and redraw
+            }
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            white-space: nowrap;
+        .header-left {
+                    simulation.stop();
+            border-bottom: 1px solid var(--border-color);
+
+        const dropZone = document.getElementById('drop-zone');
+        <aside class="left-panel">
+            font-size: 10px;
+                .attr('marker-end', 'url(#arrowhead)');
+            flex: 1;
+        /* Center - Graph */
+
+
+            padding: 12px;
+            border-radius: 4px;
+            gap: 10px;
+            fill: var(--text-primary);
+        .section-header:hover {
+            graphMode = mode;
+            gap: 8px;
+                });
+            text-transform: uppercase;
+            margin-top: 4px;
+            width: 180px;
+
+
+            let totalEdges = 0;
+
+        .brand-text {
+            if (!selectedNode) return;
+            display: flex;
+            const height = svg.node().parentElement.clientHeight;
+                .attr('text-anchor', 'middle')
+            border-radius: 8px;
+                toggle.style.transform = 'rotate(90deg)';
+            // Update outgoing edges
+            if (!stats) return;
+            font-size: 12px;
+            font-size: 24px;
+            `).join('');
+            </div>
+            border-right: 1px solid var(--border-color);
+                    if (typeof GC_GRAPH_DUMP !== 'undefined') {
+        }
+        }
+        dropZone.addEventListener('dragover', (e) => {
+            top: 70px;
+        .path-section {
+            stroke: var(--accent-orange);
+                        document.getElementById('file-name').textContent = name;
+                    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                <div class="detail-title">Node Details</div>
+        .section-content.collapsed {
+            border-radius: 6px;
+            const reader = new FileReader();
+<body>
+            const filteredLinks = links.filter(l => nodeIds.has(l.source) && nodeIds.has(l.target));
+        .loading-text {
+            padding: 12px 16px;
+            if (filter) {
+                        <div class="class-name">${escapeHtml(name)}</div>
+        .legend-dot.connected { background: var(--accent-cyan); }
+            return '0x' + BigInt(addr).toString(16).toUpperCase();
+                entries.sort((a, b) => a[0].localeCompare(b[0]));
+            transition: all 0.15s ease;
+            <div class="brand-icon">GC</div>
+            transition: all 0.2s ease;
+        .search-input::placeholder {
+
+        // Global state
+                return;
+            transition: all 0.2s ease;
+                <button class="mode-btn" id="mode-incoming" onclick="setGraphMode('incoming')">
+
+            svg.transition().call(zoom.transform, d3.zoomIdentity.translate(width/2, height/2).scale(1));
+
+                .attr('id', 'arrowhead')
+        function loadFile(file) {
+            color: var(--text-secondary);
+        }
+        .filter-btn {
+        }
+</head>
+                    processData(data);
+                    mainApp.classList.add('visible');
+                    if (pathSet.has(d.id)) {
+        }
+        .treemap-cell {
+        #main-app.visible {
+
+        let rootNodes = null;
+                <div class="tab" data-tab="roots">Roots</div>
+    </div>
+            position: absolute;
+                }
+            margin-top: 6px;
+            reader.readAsText(file);
+            padding: 8px 10px;
+            font-size: 14px;
+            color: var(--bg-primary);
+            let decimalAddr;
+                    decimalAddr = BigInt('0x' + input).toString();
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+            const list = document.getElementById('root-list');
+    <!-- Main Application -->
+            padding: 8px 12px;
+            });
+            background: var(--bg-tertiary);
+        }
+            const div = document.createElement('div');
+
+                    <span class="section-toggle" id="${categoryId}-toggle" style="margin-right: 8px; display: inline-block; transition: transform 0.2s;">&#9654;</span>
+            flex-direction: column;
+
+            background: var(--border-color);
+                if (!event.active) simulation.alphaTarget(0.3).restart();
+            gap: 8px;
+                for (const edge of (node.edges || [])) {
+            background: var(--bg-tertiary);
+        .stat-value.cyan { color: var(--accent-cyan); }
+                } else {
+                    .attr('x1', d => d.source.x)
+            margin-top: 2px;
+        }
+            font-size: 18px;
+            text-transform: uppercase;
+            const height = svg.node().parentElement.clientHeight;
+
+            overflow-y: auto;
+            display: flex;
+            background: rgba(10, 14, 20, 0.9);
+
+        }
+            position: relative;
+        .filter-btn:hover {
+            if (file) loadFile(file);
+            height: 10px;
+            document.getElementById('stat-classes').textContent = Object.keys(classStats).length.toLocaleString();
+        .loading.hidden {
+
+            cursor: pointer;
+        function zoomIn() {
+                }
+            gap: 12px;
+
+
+            g.selectAll('.node circle')
+            position: absolute;
+        .class-item:hover {
+
+
+        }
+                <div class="brand-text">Ladybird GC Heap Explorer</div>
+            text-align: center;
+            width: 400px;
+            <svg id="graph-svg"></svg>
+        .brand-icon {
+
+            font-family: 'JetBrains Mono', monospace;
+        }
+            function dragended(event) {
+                // Also select the class to show it in the graph
+                    }
+
+        .stat-item {
+                const isRoot = i === 0;
+        <header class="header">
+        (function() {
+        .node-root-badge {
+
+                renderClassList(document.getElementById('class-search').value, getCurrentSort());
+            border-color: var(--accent-cyan);
+                btn.addEventListener('click', () => {
+
+        .address-input::placeholder {
+
+                if (!classStats[className]) {
+            background: var(--graph-bg);
+                    .on('start', dragstarted)
+                    document.getElementById('pause-btn').innerHTML = '&#9654;';
+            margin-bottom: 4px;
+            gap: 24px;
+        }
+            g.selectAll('.node circle')
+            <div class="file-input-wrapper">
+
+            font-weight: 600;
+            stroke-width: 2px;
+                )
+            color: var(--accent-cyan);
+            border-left: 3px solid var(--root-color);
+            display: flex;
+            if (!node) return;
+
+
+
+            display: flex;
+        }
+            <div>
+            padding: 6px 12px;
+                .force('charge', d3.forceManyBody().strength(-150))
+
+            text-overflow: ellipsis;
+                return `
+        }
+            overflow: hidden;
+        .section-toggle {
+            color: var(--accent-cyan);
+            font-size: 10px;
+            font-size: 10px;
+            </div>
+            let entries = Object.entries(classStats);
+            if (content.style.display === 'none') {
+        }
+                });
+            for (const [type, roots] of Object.entries(rootsByType).sort((a, b) => b[1].length - a[1].length)) {
+            font-weight: 600;
+                <div class="search-box">
+        </aside>
+        }
+        }
+                    g.selectAll('.node-label').style('opacity', labelOpacity);
+        // DOM elements
+        <!-- Left Panel -->
+            background: linear-gradient(135deg, var(--accent-cyan), var(--accent-purple));
+                <div class="class-item ${stats.hasRoot ? 'root-class' : ''} ${selectedClass === name ? 'selected' : ''}"
+                })
+            font-size: 11px;
+                <div class="class-list" id="class-list"></div>
+                `;
+            z-index: 10;
+            flex-direction: column;
+        ::-webkit-scrollbar-track {
+                    .on('drag', dragged)
+            letter-spacing: -0.5px;
+            background: var(--accent-cyan);
+            document.getElementById('class-search').addEventListener('input', (e) => {
+            const visited = new Set();
+                };
+        .search-input:focus {
+            border-radius: 50%;
+
+                .join('g')
+
+
+                    </div>
+                    <span class="stat-label">Roots</span>
+                    <span class="section-toggle">&#9660;</span>
+        .drop-content {
+                    return d.isRoot ? 'var(--root-color)' : 'var(--node-default)';
+        }
+            align-items: flex-start;
+                </div>`;
+            color: var(--text-muted);
+
+        .mono {
+                .attr('r', d => d.isTarget ? 8 : 6)
+            overflow: hidden;
+
+                </div>
+
+
+            box-shadow: 0 0 60px rgba(0, 212, 255, 0.2);
+            node.append('text')
+        .graph-container {
+            }
+            border-bottom: 1px solid var(--border-color);
+
+        }
+                Click a class to visualize its instances
+
+        .selected-node-info {
+
+        .treemap-cell:hover {
+                }
+                }
+            padding: 8px;
+                visualizeClass(selectedClass);
+        }
+    <!-- Loading indicator -->
+            display: inline-block;
+                script.onload = function() {
+            font-size: 13px;
+
+            zoom = d3.zoom()
+            padding: 12px;
+            }
+        .node-address {
+            <button class="reload-btn" onclick="location.reload()">Load New File</button>
+        <aside class="right-panel">
+            gap: 8px;
+            flex-direction: column;
+        }
+            display: flex;
+            const scriptUrl = params.get('script');
+                </div>
+            cursor: pointer;
+                toggle.style.transform = 'rotate(0deg)';
+
+                `${nodes.length} nodes, ${filteredLinks.length} ${modeLabel} "${className}"`;
+            border: 1px solid var(--border-color);
+            } else if (sortBy === 'edges') {
+                    return '#6b7a8a';
+            z-index: 2000;
+
+
+        }
+        /* Graph nodes and links */
+            // Re-visualize current class if one is selected
+                        <span class="edge-address">${formatAddress(root.addr)}</span>
+            font-family: inherit;
+                    </div>`;
+                </button>
+            --bg-secondary: #0f1419;
+
+            // Collect root nodes
+                    event.stopPropagation();
+
+            color: var(--text-primary);
+        }
+            pointer-events: none;
+        .class-item:hover .class-bar {
+            loading.classList.remove('hidden');
+            padding: 2px 8px;
+            </div>
+
+            stroke-opacity: 0.3;
+            position: absolute;
+                script.src = scriptUrl;
+        }
+            border: 1px solid var(--border-color);
+                classStats[className].count++;
+            }
+            }
+                    for (const incoming of (reverseEdges[addr] || [])) {
+            return div.innerHTML;
+            stroke-width: 3px;
+
+            let html = '';
+    <script>
+        }
+
+                script.onerror = function() {
+
+        .filter-btn.active {
+            flex: 1;
+                            <div class="path-node-addr">${formatAddress(addr)}</div>
+            box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.1);
+        .header {
+            for (const addr in data) {
+            color: var(--text-secondary);
+        .search-input {
+            <div class="graph-controls">
+
+        }
+        }
+            color: var(--text-secondary);
+            border: none;
+            opacity: 0.6;
+            outline: none;
+            `).join('') || '<div class="no-selection">No outgoing edges</div>';
+                <div class="brand-sub">Visualize and analyze garbage collector snapshots</div>
+        </div>
+
+            opacity: 1;
+        .path-content {
+            display: flex;
+            if (heapData[decimalAddr]) {
+            gap: 6px;
+            font-family: 'JetBrains Mono', monospace;
+                <div class="drop-title">Drop GC Dump Here</div>
+        }
+
+                <div class="edge-item ${heapData[edge]?.root ? 'root' : ''}" onclick="selectNode('${edge}')">
+            // Limit nodes for performance
+
+        });
+            align-items: center;
+            document.getElementById('incoming-count').textContent = incoming.length;
+            dropZone.classList.remove('drag-over');
+        .stat-value.purple { color: var(--accent-purple); }
+                    <div class="no-selection">Select a node to view details</div>
+        .section-count {
+            border-color: var(--border-highlight);
+            display: flex;
+
+                event.subject.fx = null;
+                visualizeClass(className);
+            padding: 10px 20px;
+        .section-content {
+    <div id="drop-zone">
+                <div class="section-content" id="incoming-content"></div>
+            background: var(--bg-elevated);
+            margin-bottom: 6px;
+        }
+            </div>
+                }
+            background: var(--bg-tertiary);
+        </aside>
+                if (heapData[current]?.root) {
+            background: var(--bg-secondary);
+            white-space: nowrap;
+            gap: 8px;
+        }
+                </div>
+            color: var(--text-secondary);
+            overflow: hidden;
+
+            left: 32px;
+                </button>
+                </div>
+                }
+        }
+            }
+                        const name = scriptUrl.split('/').pop().replace('.js', '.json') || 'heap.json';
+                .attr('fill', d => {
+                classStats[className].instances.push(addr);
+        }
+            font-family: inherit;
+            flex: 1;
+            color: var(--bg-primary);
+            border: 1px solid var(--border-color);
+        .path-node {
+                    rootsByType[shortType] = [];
+            margin-bottom: 32px;
+
+            font-size: 13px;
+            div.textContent = text;
+        }
+            document.getElementById('graph-info').textContent =
+            border-bottom: 1px solid var(--border-color);
+
+        .graph-btn:hover {
+        }
+            }
+                    <span class="stat-label">Nodes</span>
+        .path-root-info {
+            for (let i = 0; i < path.length - 1; i++) {
+            flex: 1;
+            document.getElementById('stat-nodes').textContent = Object.keys(data).length.toLocaleString();
+                </div>
+            --border-color: #2d3a4a;
+            width: 100px;
+                    html += `<div class="edge-item root" onclick="selectNode('${root.addr}')">
+                const node = heapData[addr];
+        .edge-item:hover {
+            content.classList.toggle('collapsed');
+            font-family: inherit;
+
+            color: var(--text-primary);
+
+        }
+        }
+        let selectedClass = null;
+                    if (d.isRoot) return '#ff8ab5';
+        }
+            svg.call(zoom);
+        }
+
+        }
+                    if (d.isRoot) return '#ff8ab5';
+                        reverseEdges[edge].push(addr);
+                    <span class="stat-label">Edges</span>
+
+                <div class="legend-item"><div class="legend-dot default"></div> Other</div>
+        .no-selection {
+            document.getElementById('mode-outgoing').classList.toggle('active', mode === 'outgoing');
+            letter-spacing: 0.5px;
+        .mode-btn:first-child {
+        }
+        }
+            display: flex;
+                    btn.classList.add('active');
+
+            border: 1px solid var(--border-color);
+            font-family: 'JetBrains Mono', monospace;
+            padding: 12px 16px;
+            height: 28px;
+
+            color: var(--text-muted);
+            font-size: 18px;
+            height: 8px;
+                `${Object.keys(heapData).length.toLocaleString()} nodes loaded. Select a class to visualize.`;
+            background: var(--bg-secondary);
+    </style>
+            z-index: 1000;
+                    <span class="class-count">${stats.count.toLocaleString()}</span>
+                .selectAll('g')
+        }
+        }
+
+            right: 20px;
+            const nodes = Array.from(nodeSet).slice(0, maxNodes * 2).map(addr => ({
+
+            } else {
+                    Choose File
+                });
+                event.subject.fy = event.y;
+            grid-template-rows: auto 1fr;
+            display: flex;
+
+
+                        }
+                const script = document.createElement('script');
+        document.addEventListener('DOMContentLoaded', () => {
+            font-size: 11px;
+            display: flex;
+                    }
+            border-radius: 6px;
+            --node-default: #4a5568;
+                const className = node.class_name;
+                    loading.classList.add('hidden');
+        }
+        #graph-svg {
+            background: rgba(0, 212, 255, 0.1);
+            background: var(--bg-tertiary);
+                if (visited.has(current)) continue;
+                    <span class="path-title">Path to Root</span>
+                    <span>Heap Explorer</span>
+
+            color: var(--text-secondary);
+            display: flex;
+                .attr('markerWidth', 6)
+        }
+            </div>
+        * {
+                </div>
+                    <span class="stat-value cyan" id="stat-nodes">0</span>
+                    .attr('y2', d => d.target.y);
+            </div>
+        }
+            border-color: var(--border-highlight);
+            // Automatically find path to root
+
+            border-left: 1px solid var(--border-color);
+            background: var(--bg-secondary);
+        .loading {
+            padding: 0 8px 8px;
+            display: flex;
+            flex-direction: column;
+
+                    return path.reverse(); // Return path from root to target
+            padding: 8px;
+            font-weight: 600;
+            border-radius: 8px;
+        }
+            letter-spacing: 1px;
+            background: transparent;
+        let reverseEdges = null;
+            display: flex;
+
+
+            } else {
+
+                    if (d.isTarget) return 'var(--accent-cyan)';
+        }
+
+            document.getElementById('root-search').addEventListener('input', (e) => {
+            if (!input || !heapData) return;
+                        Incoming Edges <span class="section-count" id="incoming-count">0</span>
+            --accent-orange-dim: #cc7a2e;
+            color: var(--root-color);
+            border-bottom: 1px solid var(--border-color);
+            // Update selected node display
+            cursor: pointer;
+                .data(nodes)
+            grid-template-columns: 320px 1fr 380px;
+        .filter-row {
+                    </div>
+            transition: all 0.2s ease;
+                visited.add(current);
+            if (selectedClass) {
+            position: absolute;
+            border-radius: 6px;
+            border-color: var(--accent-cyan);
+            </div>
+            color: var(--text-secondary);
+            list.innerHTML = entries.map(([name, stats]) => `
+            height: 40px;
+            const hex = BigInt(addr).toString(16).toUpperCase();
+                    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+                <div class="filter-row">
+
+            transform: translateX(-50%);
+        function resetZoom() {
+        .detail-header {
+            padding: 40px 20px;
+            font-weight: 700;
+                        Outgoing Edges <span class="section-count" id="outgoing-count">0</span>
+        }
+                    loading.classList.add('hidden');
+
+            border-radius: 8px;
+
+                html += `<div class="root-category-header" onclick="toggleRootCategory('${categoryId}')" style="background: var(--bg-tertiary); margin-bottom: 2px; cursor: pointer;">
+            font-family: inherit;
+                    for (const edge of (node.edges || [])) {
+
+                <button class="graph-btn" onclick="toggleSimulation()" title="Pause/Resume" id="pause-btn">&#9208;</button>
+            const width = svg.node().parentElement.clientWidth;
+
+        }
+            overflow-y: auto;
+            };
+                .attr('viewBox', '-0 -5 10 10')
+        .reload-btn {
+        }
+                    // Show what references this class (incoming edges)
+        }
+            classStats = {};
+
+            <div class="header-left">
+
+        #file-input {
+            font-size: 12px;
+                        text = text.slice(prefix.length).replace(/;\s*$/, '');
+        }
+            border-radius: 50%;
+            } else if (sortBy === 'name') {
+            }
+            font-weight: 600;
+                .attr('stroke', d => {
+
+                isTarget: instances.includes(addr)
+            document.getElementById('mode-incoming').classList.toggle('active', mode === 'incoming');
+                if (graphMode === 'outgoing') {
+        .file-input-btn {
+        }
+            top: 14px;
+
+
+                </div>
+            border-color: var(--accent-cyan);
+
+            border: 1px solid var(--border-color);
+                <div class="stat-item">
+                const current = path[path.length - 1];
+                .text(d => d.class_name)
+
+            margin: 0;
+<head>
+            --root-color: #ff6b9d;
+        .stat-label {
+            // Collect connected nodes based on mode
+                <div class="legend-item"><div class="legend-dot selected"></div> Selected</div>
+        .legend-dot.selected { background: var(--accent-orange); }
+            </div>
+
+            border: 1px solid var(--border-color);
+        /* Edge direction toggle */
+                const isTarget = i === path.length - 1;
+                .attr('orient', 'auto')
+            display: flex;
+
+        }
+            --border-highlight: #3d4f66;
+            font-family: 'JetBrains Mono', monospace;
+            align-items: center;
+            color: var(--text-secondary);
+            text-align: center;
+            const nodeIds = new Set(nodes.map(n => n.id));
+        }
+            padding: 12px 16px;
+                    selectNode(d.id);
+            background: var(--bg-secondary);
+            display: flex;
+            transition: all 0.2s ease;
+            const content = document.getElementById(section + '-content');
+            background: var(--border-highlight);
+
+                alert('Invalid address format');
+                <div class="section-content" id="outgoing-content"></div>
+            display: flex;
+            justify-content: center;

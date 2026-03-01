@@ -1,0 +1,3 @@
+    static async() {}
+class A {
+}

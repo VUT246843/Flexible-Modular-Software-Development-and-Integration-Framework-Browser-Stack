@@ -1,0 +1,3 @@
+    method() {}
+};
+var x = class {

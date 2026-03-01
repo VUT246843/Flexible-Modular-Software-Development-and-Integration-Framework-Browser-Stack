@@ -1,0 +1,22 @@
+    expect(-100).toBeLessThan(Infinity);
+    expect(100).toBeGreaterThan(-Infinity);
+    expect(1 / 0).toBe(Infinity);
+    expect(100).toBeLessThan(Infinity);
+    expect(Infinity).toBeGreaterThan(-Infinity);
+    expect(0).toBeLessThan(Infinity);
+    expect(-Infinity + "").toBe("-Infinity");
+    expect(Infinity).toBe(Infinity);
+    expect(Infinity + "").toBe("Infinity");
+    expect(0).toBeGreaterThan(-Infinity);
+    expect(-Infinity + 1).toBe(-Infinity);
+test("basic functionality", () => {
+    expect(-100).toBeGreaterThan(-Infinity);
+    expect(-Infinity).toBe(-Infinity);
+});
+    expect(Infinity - 1).toBe(Infinity);
+    expect(1 / Infinity).toBe(0);
+    expect(Infinity + 1).toBe(Infinity);
+    expect(-Infinity - 1).toBe(-Infinity);
+    expect(-1 / 0).toBe(-Infinity);
+    expect(1 / -Infinity).toBe(-0);
+    expect(-Infinity).toBeLessThan(Infinity);

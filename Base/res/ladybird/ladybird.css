@@ -1,0 +1,187 @@
+}
+
+button.primary-button,
+    border-color: var(--violet-100);
+
+button.primary-button:hover {
+    --slate-blue-80: #77a1d1;
+}
+
+        --secondary-button-hover: #e1e1e1;
+        --toggle-background-color: #555555;
+    }
+    --indigo-900: #190c4a;
+    --slate-blue-50: #97bce6;
+}
+    padding: 0;
+button.secondary-button:hover {
+input[type="checkbox"][switch]:checked::before {
+input[type="url"],
+
+ * Generic form controls.
+button.primary-button {
+
+        --toggle-background-color: #cccccc;
+        --secondary-button-color: #dddddd;
+    --indigo-10: #a5a6f2;
+}
+}
+    --indigo-20: #8a88eb;
+input[type="checkbox"][switch]:checked {
+    }
+    filter: unset;
+.hidden {
+    font-size: 14px;
+ */
+button.secondary-button {
+
+}
+    --slate-blue-10: #cbe0f7;
+}
+    border: none;
+    --indigo-80: #301f82;
+    --indigo-100: #2a1373;
+    outline: none;
+    --violet-30: #c3abff;
+
+
+    opacity: 0;
+    background-color: var(--violet-900);
+}
+}
+    color: var(--text-color);
+    border-radius: 4px;
+
+}
+    color: var(--text-color);
+    --violet-300: #8257e6;
+    outline: none;
+
+        --secondary-button-active: #e9e9e9;
+button.secondary-button:active {
+body {
+    --indigo-40: #553fc4;
+    --slate-blue-40: #a8c8ed;
+button.primary-button:active {
+    --indigo-30: #6851d6;
+input[type="text"],
+}
+input[type="search"],
+input[type="text"]:focus,
+    color: white;
+    --violet-50: #ab8ef5;
+
+    padding: 10px 12px;
+button.primary-button:disabled {
+    height: 24px;
+}
+    background-color: var(--violet-100);
+        --secondary-button-hover: #505050;
+        --text-color: #e0e0e0;
+
+
+    --violet-900: #6a39db;
+
+    color-scheme: light dark;
+input[type="url"]:focus,
+/**
+    outline: none;
+input[type="checkbox"][switch]::before {
+button.primary-button:hover,
+button.secondary-button:active {
+select {
+        --text-color: #2f3640;
+    --indigo-300: #260f73;
+    border: 0.6em solid white;
+}
+
+}
+    --violet-80: #936fed;
+    :root {
+button.primary-button:active,
+    --indigo-50: #4d37b8;
+input[type="number"],
+
+
+
+
+    --slate-blue: var(--slate-blue-100);
+    --indigo-500: #1d0c59;
+}
+
+    --slate-blue-300: #5c8ecc;
+input[type="checkbox"] {
+:root {
+        --secondary-button-active: #444444;
+    --violet-10: #e0d4ff;
+    --violet-40: #b496ff;
+    width: 14px;
+    :root {
+
+    left: calc(100% - 1.3em);
+    --slate-blue-30: #b6d2f2;
+
+
+    --slate-blue-900: #4872a3;
+    border-radius: 4px;
+    left: 3px;
+button.secondary-button {
+    width: 50px;
+        --secondary-button-color: #555555;
+@media (prefers-color-scheme: dark) {
+    --slate-blue-100: #6d98cc;
+    --violet-500: #7a4ce6;
+
+input[type="checkbox"][switch] {
+
+    accent-color: var(--violet-100);
+
+
+    --slate-blue-60: #86add9;
+}
+    background-color: var(--secondary-button-active);
+
+    height: 14px;
+
+
+    --violet-100: #8a64e5;
+    display: none;
+
+    --slate-blue-500: #5484bf;
+    cursor: pointer;
+select:focus {
+    cursor: pointer;
+@media (prefers-color-scheme: light) {
+    background-color: var(--secondary-button-color);
+    background-color: var(--violet-60);
+
+    outline: none;
+    padding: 10px 15px;
+    margin: 0;
+    font-family: sans-serif;
+input[type="search"]:focus,
+
+}
+    background-color: var(--secondary-button-hover);
+    font-size: 14px;
+    --violet-20: #cab5ff;
+button.secondary-button:hover {
+}
+
+}
+    --slate-blue-20: #c1d9f5;
+input[type="number"]:focus,
+    background-color: var(--toggle-background-color);
+    background-color: var(--violet-500);
+* {
+    --indigo-60: #3c28a1;
+    --violet-60: #9d7cf2;
+}
+    background-color: var(--violet-100);
+    --indigo: var(--indigo-100);
+}
+}
+    --violet: var(--violet-100);
+
+}
+    background-color: white;
